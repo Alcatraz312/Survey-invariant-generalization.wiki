@@ -3,7 +3,7 @@
 
 The same preprocessing pipeline is applied to both SDSS and LAMOST. 
 The goal is to bring both datasets onto a common footing with minimal 
-survey-specific processing — only what is strictly necessary for the 
+survey-specific processing, only what is strictly necessary for the 
 model to ingest both datasets.
 
 Relevant scripts:
@@ -84,8 +84,7 @@ After running the full preprocessing pipeline the following files are produced:
 
 ## Why Minimal Preprocessing?
 
-Steps that would artificially reduce the difference between the two surveys 
-— such as resolution matching, bad pixel masking, or continuum fitting, 
+Steps that would artificially reduce the difference between the two surveys, such as resolution matching, bad pixel masking, or continuum fitting, 
 were deliberately avoided. If the model generalises to LAMOST despite 
 minimal preprocessing, the result is more meaningful than if the two 
 datasets had been extensively massaged to look similar before training. 
