@@ -6,9 +6,6 @@ The goal is to bring both datasets onto a common footing with minimal
 survey-specific processing, only what is strictly necessary for the 
 model to ingest both datasets.
 
-Relevant scripts:
-- `scripts/preprocess_sdss.py`
-- `scripts/preprocess_lamost.py`
 
 ### Step 1 — Wavelength Masking
 
