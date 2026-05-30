@@ -255,25 +255,6 @@ Minimum learning rate floor: $10^{-5}$.
 
 ---
 
-## Hyperparameter Selection
-
-Bayesian optimisation using Optuna with a multi-objective criterion 
-minimising both validation regression loss and validation classification 
-loss simultaneously. 15 trials, 70 epochs per trial.
-
-| Hyperparameter | Selected Value |
-|---|---|
-| Latent dimension | 128 |
-| KL weight $\beta$ | 0.03 |
-| Batch size | 256 |
-| LR scheduler patience | 10 |
-| Task learning rate | $3 \times 10^{-4}$ |
-| Reconstruction learning rate | $1 \times 10^{-4}$ |
-| Loss aggregation | Uncertainty weighting |
-| Max epochs | 200 |
-
----
-
 ## Transfer to LAMOST
 
 Once training is complete the model is placed in evaluation mode and applied 
