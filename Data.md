@@ -10,7 +10,7 @@ collected, and the preprocessing pipeline applied to both before training.
 | Property | SDSS | LAMOST |
 |---|---|---|
 | Data Release | DR18 | DR11 v2.0 |
-| Role | Training / Validation / Test | Zero-shot transfer target |
+| Role | Training / Validation / Test | Transfer target |
 | Total Stars | 21,934 | 20,000 |
 | Spectral Classes | O, B, A, F, G, K, M | A, F, G, K |
 | Wavelength Range | 3745–9533 Å (mean) | 3700–9090 Å (mean) |
