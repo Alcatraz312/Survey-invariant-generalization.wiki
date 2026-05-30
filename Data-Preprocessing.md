@@ -26,7 +26,7 @@ Surviving spectra are resampled onto a uniform linear grid of
 
 SpectRes computes the flux in each new pixel by integrating over the 
 original spectrum weighted by the fractional overlap between old and new 
-pixels — conserving flux rather than just interpolating between sample 
+pixels, conserving flux rather than just interpolating between sample 
 points. This is important at grid boundaries and in regions where the 
 original pixel scale is coarser than the target grid.
 
@@ -60,7 +60,7 @@ $$y_{\text{norm}} = \frac{y - \mu_{\text{SDSS}}}{\sigma_{\text{SDSS}}}$$
 The normalisation statistics are saved as `reg_mu.npy` and `reg_sigma.npy` 
 and reused throughout all subsequent steps.
 
-Crucially, **LAMOST labels are normalised using the same SDSS statistics** — 
+Crucially, **LAMOST labels are normalised using the same SDSS statistics**, 
 not LAMOST-specific statistics. This places both surveys in the same label 
 coordinate system so that predictions from the regression head are directly 
 comparable across surveys.
@@ -85,7 +85,7 @@ After running the full preprocessing pipeline the following files are produced:
 ## Why Minimal Preprocessing?
 
 Steps that would artificially reduce the difference between the two surveys 
-— such as resolution matching, bad pixel masking, or continuum fitting — 
+— such as resolution matching, bad pixel masking, or continuum fitting, 
 were deliberately avoided. If the model generalises to LAMOST despite 
 minimal preprocessing, the result is more meaningful than if the two 
 datasets had been extensively massaged to look similar before training. 
