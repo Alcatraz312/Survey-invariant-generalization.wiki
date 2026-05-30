@@ -114,7 +114,6 @@ Atmospheric parameters and SNR values were matched from the metadata CSV
 by OBSID. All parsed spectra were stored in 
 `data/lamost_combined.h5`.
 
-Relevant script: `scripts/preprocess_lamost_consolidation.py`
 
 ### Class Distribution
 
