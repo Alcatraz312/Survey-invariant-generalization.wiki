@@ -128,7 +128,7 @@ $\sigma$ normally during backpropagation.
 
 ## Architecture
 
-<img width="1376" height="688" alt="image" src="https://github.com/user-attachments/assets/636fb20b-e97c-4992-9c5e-976c2ad611d4" />
+<img width="1376" height="450" alt="image" src="https://github.com/user-attachments/assets/636fb20b-e97c-4992-9c5e-976c2ad611d4" />
 
 ### Encoder
 
