@@ -19,7 +19,7 @@ The pipeline has four stages:
 
 1. Data from both surveys is placed onto a common wavelength grid and preprocessed
 2. A multitask VAE is trained end-to-end on SDSS data
-3. The trained model is applied zero-shot to LAMOST, no weights are updated
+3. The trained model is transfered to LAMOST without any retraining, no weights are updated
 4. Outputs are collected and evaluated against ground truth labels
 
 ---
